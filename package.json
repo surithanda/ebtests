@@ -1,0 +1,26 @@
+{
+  "name": "ebapi-test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:register": "jest tests/auth/register.test.js",
+    "test:login": "jest tests/auth/login.test.js",
+    "test:otp": "jest tests/auth/otp.test.js",
+    "test:forgot": "jest tests/auth/forgot.test.js",
+    "test:reset": "jest tests/auth/reset.test.js",
+    "test:auth": "jest tests/auth",
+    "test:sequential": "node runTests.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "axios": "^1.11.0",
+    "dotenv": "^17.2.1",
+    "jest": "^30.0.5",
+    "supertest": "^7.1.4"
+  }
+}
